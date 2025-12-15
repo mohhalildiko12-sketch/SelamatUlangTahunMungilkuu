@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Untuk Mungilku ❤️</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Playfair+Display:wght@400;700&family=Caveat:wght@400;700&family=Poppins:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="loading-screen" class="screen">
+      <h1 class="title">Sebuah Hadiah Spesial Menanti Untukmu</h1>
+      <p>Masukkan tanggal jadian kita untuk bisa membuka keajaiban ini.</p>
+
+      <input
+        type="password"
+        id="password-input"
+        placeholder="Kode Rahasia (Contoh: 01012024)"
+      />
+      <button onclick="checkPassword()">Buka Sekarang</button>
+      <p id="error-message" class="error-text"></p>
+
+      <div id="pre-countdown" class="hidden">
+        <h2>Waktu Keajaiban Dimulai Dalam:</h2>
+        <div id="countdown-timer" class="timer-display">
+          <div class="timer-unit">
+            <span id="days">00</span><label>Hari</label>
+          </div>
+          <div class="timer-unit">
+            <span id="hours">00</span><label>Jam</label>
+          </div>
+          <div class="timer-unit">
+            <span id="minutes">00</span><label>Menit</label>
+          </div>
+          <div class="timer-unit">
+            <span id="seconds">00</span><label>Detik</label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="gift-menu-screen" class="screen hidden">
+      <div class="gift-menu-wrapper">
+        <h1 class="title">THESE ARE FOR YOU!</h1>
+        <p class="subtitle">I hope you like it, I love you!</p>
+
+        <div class="gift-icon-grid">
+          <div class="gift-icon-card" data-target="gallery-section">
+            <span class="icon-label">Memories</span>
+            <i class="icon-placeholder">🖼️</i>
+          </div>
+
+          <div class="gift-icon-card" data-target="message-section">
+            <span class="icon-label">Heartfelt Message</span>
+            <i class="icon-placeholder">💌</i>
+          </div>
+
+          <div class="gift-icon-card" data-target="music-section">
+            <span class="icon-label">Our Melody</span>
+            <i class="icon-placeholder">🎶</i>
+          </div>
+
+          <div class="gift-icon-card" data-target="surprise-section">
+            <span class="icon-label">Final Gift</span>
+            <i class="icon-placeholder">🎁</i>
+          </div>
+        </div>
+
+        <button onclick="viewAllContent()" class="view-all-button">
+          Lihat Semua Konten Sekaligus
+        </button>
+      </div>
+    </div>
+
+    <div id="main-content" class="screen hidden">
+      <header class="main-header">
+        <h1>HAPPY BIRTHDAY, NUR WIDYA WARAPSARI MILE</h1>
+        <p>Halaman ini berisi semua cinta, doa, dan kenangan terbaik kita.</p>
+      </header>
+
+      <section class="gallery hidden" id="gallery-section">
+        <h2>📸 Galeri Kenangan Abadi</h2>
+        <div class="photo-grid">
+          <div class="photo-card-wrapper">
+            <img src="foto1.jpeg" alt="Foto Kenangan 1" class="photo-card" />
+          </div>
+
+          <div class="photo-card-wrapper">
+            <img src="poto2.jpeg" alt="Foto Kenangan 2" class="photo-card" />
+          </div>
+
+          <div class="photo-card-wrapper">
+            <img src="foto3.jpeg" alt="Foto Kenangan 3" class="photo-card" />
+          </div>
+
+          <div class="photo-card-wrapper">
+            <img src="foto4.jpeg" alt="Foto Kenangan 4" class="photo-card" />
+          </div>
+
+          <div class="photo-card-wrapper">
+            <img src="foto5.jpeg" alt="Foto Kenangan 5" class="photo-card" />
+          </div>
+
+          <div class="photo-card-wrapper">
+            <img src="foto6.jpeg" alt="Foto Kenangan 6" class="photo-card" />
+          </div>
+
+          <div class="photo-card-wrapper">
+            <img src="foto7.jpeg" alt="Foto Kenangan 7" class="photo-card" />
+          </div>
+
+          <div class="photo-card-wrapper">
+            <img src="foto8.jpeg" alt="Foto Kenangan 8" class="photo-card" />
+          </div>
+
+          <div class="photo-card-wrapper">
+            <img src="foto9.jpeg" alt="Foto Kenangan 9" class="photo-card" />
+          </div>
+
+          <div class="photo-card-wrapper">
+            <img src="foto10.jpeg" alt="Foto Kenangan 10" class="photo-card" />
+          </div>
+        </div>
+      </section>
+
+      <section class="message-section hidden" id="message-section">
+        <h2>💖 Ucapan Tulus dan Doa</h2>
+        <div class="message-box">
+          <p>
+            Haloooo mungilkuuuu happy birthday yaa💝🤍 Hari ini adalah hari yang
+            paling alil tunggu karena alil bisa mengucap kebahagiaan seseorang
+            yang berati segalanya bagi alil. Akin adalah alasan tersenyum setiap
+            hari, alasan alil selalu merasa kuat saat dunia terasa beratt.
+            semoga hari ini memberikanmu banyak kebahagiaan, seperti kamu
+            memberikan kebahagiaan dalam hidupku setiap saat. dengan usiamu yang
+            sekarang semoga kepribadian mu jauh lebih baik dari pada yang
+            sebelumnya ya, menjadi wanita tanggung, aku bingung harus
+            mendeskripsikan gimana lagi tentang dirimu pokoknya jadilah wanita
+            yang berguna bagi sesama ya cantikkk🥺🤍🤍🤍 maaf kalo kamu harus
+            ketemu cowok yang kaya aku, yang jauh dari kata sempurna😌🥺 yang
+            sering bikin kamu marah, bikin kamu nangis, kecewa dengan sikap ku
+            yang kaya gini aku minta maaf yaa🥺🥺. I have no better gift to give
+            you on this special day than my endless love💝💝💝💝💝🤍🤍🤍🤍
+          </p>
+          <p>Halil Diko</p>
+        </div>
+      </section>
+
+      <section class="music-section hidden" id="music-section">
+        <h2>🎧 Our Melody</h2>
+        <p>
+          Lagu dari Cigarettes After Sex adalah lagu kesukaanmu yang selalu kamu
+          dengar di setiap hari.
+        </p>
+
+        <button id="play-music-btn" onclick="playMusic()">
+          Putar Lagu Favorit Kamu 🎶
+        </button>
+
+        <audio id="bg-music" loop>
+          <source
+            src="Apocalypse - Cigarettes After Sex.mp3"
+            src="K. - Cigarettes After Sex.mp3"
+            src="Cry - Cigarettes After Sex.mp3"
+            type="audio/mpeg"
+          />
+          Browser Anda tidak mendukung elemen audio.
+        </audio>
+      </section>
+
+      <section class="surprise-section hidden" id="surprise-section">
+        <h2>🎁 Hadiah Terakhir Menantimu!</h2>
+        <button onclick="openGift()">Buka Kado Spesial!</button>
+      </section>
+
+      <footer class="main-footer">
+        <p>Dibuat dengan semua cintaku, Halil Diko.</p>
+      </footer>
+
+      <button onclick="backToMenu()" class="back-button">
+        Kembali ke Menu Hadiah
+      </button>
+    </div>
+
+    <div id="surprise-overlay" class="overlay hidden">
+      <div id="balloon-container"></div>
+      <div class="surprise-content">
+        <h2>🎉 SELAMAT ULANG TAHUN KE 20 MUNGILKUUU! 🎉</h2>
+        <div class="cake-container new-spin-animation">
+          <div class="cake-base"></div>
+          <div class="cake-layer layer-3"></div>
+          <div class="cake-layer layer-2"></div>
+          <div class="cake-layer layer-1"></div>
+          <div class="icing"></div>
+          <div class="candle">
+            <div class="flame"></div>
+          </div>
+        </div>
+        <p>Semoga harimu dipenuhi kebahagiaan. I love you!</p>
+        <button onclick="closeSurprise()">Tutup</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

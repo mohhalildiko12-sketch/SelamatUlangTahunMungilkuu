@@ -1,0 +1,459 @@
+/* Palet Warna & Font (Menggabungkan Soft Pink dan Rustic untuk tampilan Estetik) */
+:root {
+  --primary-bg: #fff0e5; /* Kertas Krem Sangat Muda (Background Utama) */
+  --accent-soft: #e1a69e; /* Pink/Salmon Pudar (Garis Aksen, Tombol Kotak) */
+  --accent-dark: #7c4f4f; /* Cokelat Tua/Maroon (Judul & Teks Utama) */
+  --text-color: #5c3345;
+  --paper-card: #fdf9f3; /* Warna Kertas Kartu/Kotak Menu */
+  --white-trans: rgba(255, 255, 255, 0.9);
+}
+
+/* --- Styling Dasar & Utility --- */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--primary-bg);
+  color: var(--text-color);
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Dancing Script", cursive; /* Judul Handwriting & Flowy */
+  color: var(--accent-dark);
+  margin-top: 0;
+  font-weight: 700;
+}
+
+.hidden {
+  display: none !important; /* Kelas universal untuk menyembunyikan elemen */
+}
+
+.screen {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px 0;
+  box-sizing: border-box;
+}
+
+/* --- BAGIAN 1: Login & Countdown --- */
+#loading-screen {
+  background: linear-gradient(
+    135deg,
+    var(--accent-soft) 0%,
+    var(--primary-bg) 100%
+  );
+  text-align: center;
+  justify-content: center;
+}
+
+#loading-screen h1 {
+  font-size: 3.5em;
+  text-shadow: 1px 1px 3px rgba(255, 255, 255, 0.5);
+}
+
+/* Input dan Tombol */
+#password-input {
+  padding: 12px;
+  margin: 15px 0;
+  width: 250px;
+  border: 2px solid var(--accent-soft);
+  border-radius: 5px;
+  text-align: center;
+  background-color: var(--paper-card);
+}
+
+button {
+  background-color: var(--accent-soft);
+  color: var(--accent-dark);
+  padding: 12px 25px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  letter-spacing: 1px;
+  box-shadow: 3px 3px 0px var(--accent-dark); /* Efek 3D Rustic */
+  transition: all 0.2s;
+}
+
+button:hover {
+  background-color: #d38e86;
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0px var(--accent-dark);
+}
+
+/* Timer Display */
+.timer-display {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.timer-unit {
+  background-color: var(--paper-card);
+  border-radius: 15px;
+  padding: 15px 20px;
+  box-shadow: 4px 4px 0px rgba(0, 0, 0, 0.1);
+  border: 1px solid var(--accent-soft);
+}
+
+.timer-unit span {
+  font-family: "Caveat", cursive; /* Font Lucu untuk Angka */
+  font-size: 2.8em;
+  color: var(--accent-dark);
+}
+
+/* --- BAGIAN 2: HALAMAN KOTAK HADIAH BARU (Menu Interaktif) --- */
+#gift-menu-screen {
+  justify-content: center;
+}
+
+.gift-menu-wrapper {
+  background-color: white;
+  padding: 50px;
+  border-radius: 10px;
+  box-shadow: 10px 10px 0px var(--accent-soft);
+  text-align: center;
+  max-width: 600px;
+  border: 2px solid var(--accent-soft);
+}
+
+.gift-menu-wrapper h1 {
+  font-size: 3em;
+}
+
+.gift-menu-wrapper .subtitle {
+  font-family: "Poppins", sans-serif;
+  color: var(--text-color);
+  margin-bottom: 30px;
+}
+
+.gift-icon-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.gift-icon-card {
+  background-color: var(--paper-card);
+  border: 2px solid var(--accent-soft);
+  border-radius: 8px;
+  padding: 20px;
+  cursor: pointer;
+  box-shadow: 4px 4px 0px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s;
+}
+
+.gift-icon-card:hover {
+  background-color: var(--accent-soft);
+  color: white; /* Ikon dan Label berubah putih saat hover */
+  transform: translateY(-5px);
+  box-shadow: 6px 6px 0px var(--accent-dark);
+}
+
+.icon-placeholder {
+  display: block;
+  font-size: 4em;
+  margin-bottom: 5px;
+}
+
+.icon-label {
+  font-family: "Caveat", cursive;
+  font-size: 1.2em;
+  font-weight: bold;
+}
+
+/* --- BAGIAN 3: KONTEN UTAMA (MODULAR) --- */
+#main-content {
+  justify-content: flex-start;
+}
+
+#main-content section {
+  /* Mengandalkan kelas .hidden di HTML untuk menyembunyikan/menampilkan */
+  max-width: 1000px;
+  width: 90%;
+  margin: 40px auto;
+}
+
+.main-header {
+  background-color: var(--paper-card);
+  padding: 30px 20px;
+  width: 100%;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 40px;
+}
+
+.main-header h1 {
+  font-size: 3em;
+  font-family: "Dancing Script", cursive;
+}
+
+/* Galeri (Desain Polaroid/Scrapbook) */
+.photo-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.photo-card-wrapper {
+  position: relative;
+  width: 250px;
+  padding: 15px 15px 40px 15px;
+  background-color: white;
+  box-shadow: 8px 8px 0px var(--accent-soft);
+  border: 1px solid #d7ccc8;
+  border-radius: 4px;
+  transform: rotate(calc(var(--rotation) * 1deg));
+  transition: transform 0.3s;
+}
+
+/* Rotasi Polaroid */
+.photo-card-wrapper:nth-child(3n + 0) {
+  --rotation: 5; /* Rotasi acak positif */
+}
+.photo-card-wrapper:nth-child(3n + 1) {
+  --rotation: -3; /* Rotasi acak negatif */
+}
+.photo-card-wrapper:nth-child(3n + 2) {
+  --rotation: 0; /* Hampir tegak lurus */
+}
+
+.photo-card {
+  width: 100%;
+  height: 200px;
+  object-fit: fill;
+  display: block;
+  border: 1px solid #d7ccc8;
+}
+
+/* Pesan */
+.message-box {
+  background-color: var(--paper-card);
+  padding: 30px 40px;
+  border-radius: 8px;
+  border: 2px dashed var(--accent-soft);
+  text-align: center;
+  box-shadow: 4px 4px 0px rgba(0, 0, 0, 0.1);
+}
+
+.message-box p {
+  font-family: "Caveat", cursive;
+  font-size: 1.5em;
+  line-height: 1.5;
+}
+
+/* Footer & Tombol Kembali */
+.main-footer {
+  padding: 20px;
+  width: 100%;
+  background-color: var(--accent-soft);
+  color: var(--accent-dark);
+  margin-top: 50px;
+}
+
+.back-button {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 50;
+}
+
+/* --- BAGIAN 4: ANIMASI KEJUTAN (OVERLAY) --- */
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999; /* Z-index tertinggi */
+}
+
+/* Latar Belakang Overlay Kejutan */
+#surprise-overlay {
+  background: linear-gradient(
+    to top,
+    rgba(255, 255, 255, 0.8),
+    rgba(255, 230, 240, 0.95)
+  );
+}
+
+.surprise-content {
+  z-index: 10001; /* Pastikan di atas semua balon */
+  background-color: var(--paper-card);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+  position: relative;
+  max-width: 400px;
+  animation: fade-in 1s ease-out;
+  text-align: center;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes cake-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.5) rotate(-15deg);
+  }
+  70% {
+    transform: scale(1.1) rotate(5deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+.cake-container {
+  /* Wadah utama, digunakan untuk posisi dan animasi awal (bounce-in sudah ada) */
+  width: 200px;
+  height: 150px;
+  margin: 30px auto 40px;
+  position: relative;
+  /* Menerapkan animasi muncul 'bounce-in' dari Surprise Overlay */
+  animation: bounce-in 1s cubic-bezier(0.68, -0.55, 0.27, 1.55 forwards);
+}
+
+.cake-base {
+  /* Dasar piringan kue */
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 220px;
+  height: 15px;
+  background-color: #d7ccc8; /* Abu-abu piring */
+  border-radius: 50%;
+  box-shadow: 0 5px 0 rgba(0, 0, 0, 0.1);
+}
+
+.cake-layer {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 180px;
+  background-color: #ffe0b2; /* Warna Kue Kuning */
+  border-radius: 50% / 10%; /* Bentuk elips untuk efek 3D */
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.5),
+    0 4px 0 rgba(0, 0, 0, 0.15); /* Efek pencahayaan dan bayangan 3D */
+}
+
+/* Kustomisasi Ukuran dan Posisi Layer (Tiga Tingkat) */
+.layer-1 {
+  width: 200px;
+  height: 40px;
+  bottom: 50px;
+  background-color: #f7a3a3; /* Layer Bawah (Pink Terang) */
+}
+
+.layer-2 {
+  width: 170px;
+  height: 35px;
+  bottom: 80px;
+}
+
+.layer-3 {
+  width: 150px;
+  height: 30px;
+  bottom: 110px;
+  background-color: var(--accent-soft); /* Layer Atas (Salmon Pudar) */
+}
+
+.icing {
+  /* Bagian Icing (Topping) */
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 30px; /* Di atas layer 3 */
+  width: 150px;
+  height: 10px;
+  background-color: var(--white-trans); /* Putih transparan/krem */
+  border-radius: 50%;
+  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.1),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.8); /* Bayangan kecil untuk kedalaman */
+}
+
+/* --- LOGIKA ANIMASI BALON CSS --- */
+
+#balloon-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 10000;
+}
+
+.balloon {
+  position: absolute;
+  width: 50px;
+  height: 70px;
+  background-color: var(--paper-card); /* Warna default dari palet */
+  border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+  opacity: 0.8;
+  box-shadow: inset -5px -5px 5px rgba(0, 0, 0, 0.1);
+  animation: drift 10s infinite linear, sway 5s infinite ease-in-out alternate;
+}
+
+/* Kustomisasi Warna Balon (Menggunakan warna tema Anda) */
+.balloon:nth-child(3n + 0) {
+  background-color: var(--accent-soft);
+}
+.balloon:nth-child(3n + 1) {
+  background-color: #f7a3a3; /* Pink sedikit lebih terang */
+}
+.balloon:nth-child(3n + 2) {
+  background-color: var(--paper-card);
+}
+
+/* Animasi Balon: Melayang ke Atas */
+@keyframes drift {
+  0% {
+    transform: translateY(100vh);
+    opacity: 0;
+  }
+  1% {
+    opacity: 1;
+  }
+  99% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-100vh);
+    opacity: 0;
+  }
+}
+
+/* Animasi Balon: Bergerak ke Kiri dan Kanan */
+@keyframes sway {
+  0% {
+    transform: translateX(0) rotate(2deg);
+  }
+  100% {
+    transform: translateX(50px) rotate(-2deg);
+  }
+}
